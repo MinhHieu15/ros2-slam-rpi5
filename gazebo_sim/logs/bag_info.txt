@@ -1,0 +1,16 @@
+
+Files:             tb3_bag_0.mcap
+Bag size:          21.3 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          186.961696742s
+Start:             Dec  7 2026 03:01:45.597412580 (1796612505.597412580)
+End:               Dec  7 2026 03:04:52.559109322 (1796612692.559109322)
+Messages:          197163
+Topic information: Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 166944 | Serialization Format: cdr
+                   Topic: /odom | Type: nav_msgs/msg/Odometry | Count: 8347 | Serialization Format: cdr
+                   Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 834 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 21037 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+Service:           0
+Service information: 

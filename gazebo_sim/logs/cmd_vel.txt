@@ -1,0 +1,15 @@
+header:
+  stamp:
+    sec: 22
+    nanosec: 26000000
+  frame_id: base_link
+twist:
+  linear:
+    x: 0.15
+    y: 0.0
+    z: 0.0
+  angular:
+    x: 0.0
+    y: 0.0
+    z: 0.0
+---

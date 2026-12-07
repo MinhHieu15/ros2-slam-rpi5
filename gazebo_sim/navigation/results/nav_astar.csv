@@ -1,0 +1,5 @@
+algorithm,goal,reached,time_s,driven_m,final_error_m,min_scan_m,plan_ms,expanded,length_m,turns
+astar,0,1,21.3,3.069,0.117,0.197,2.057,194,3.228,4
+astar,1,1,15.9,2.133,0.118,0.197,2.019,234,2.285,7
+astar,2,1,20.6,2.866,0.116,0.12,1.828,273,3.056,9
+astar,3,1,29.2,3.906,0.11,0.223,2.748,294,4.099,15

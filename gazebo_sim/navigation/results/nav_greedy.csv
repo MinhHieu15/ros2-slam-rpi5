@@ -1,0 +1,5 @@
+algorithm,goal,reached,time_s,driven_m,final_error_m,min_scan_m,plan_ms,expanded,length_m,turns
+greedy,0,1,21.0,3.099,0.117,0.207,0.547,50,3.258,7
+greedy,1,1,16.3,2.162,0.11,0.223,0.437,39,2.314,5
+greedy,2,1,21.3,2.862,0.106,0.173,0.388,57,3.18,9
+greedy,3,1,28.6,3.972,0.119,0.196,0.607,72,4.216,13

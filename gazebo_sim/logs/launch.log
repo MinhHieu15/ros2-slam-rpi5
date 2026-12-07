@@ -1,0 +1,78 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-07-03-00-50-122026-b3d3bb3008d4-57
+[INFO] [launch]: Default logging verbosity is set to INFO
+urdf_file_name : turtlebot3_burger.urdf
+urdf_file_name : turtlebot3_burger.urdf
+urdf_file_name : turtlebot3_burger.urdf
+[INFO] [gazebo-1]: process started with pid [75]
+[INFO] [gazebo-2]: process started with pid [76]
+[INFO] [create-3]: process started with pid [78]
+[INFO] [parameter_bridge-4]: process started with pid [80]
+[INFO] [robot_state_publisher-5]: process started with pid [81]
+[INFO] [async_slam_toolbox_node-6]: process started with pid [82]
+[INFO] [wander-7]: process started with pid [83]
+[robot_state_publisher-5] [INFO] [1796612450.921105446] [robot_state_publisher]: Robot initialized
+[create-3] [INFO] [1796612450.921812133] [ros_gz_sim]: Requesting list of world names.
+[gazebo-2] QStandardPaths: XDG_RUNTIME_DIR not set, defaulting to '/tmp/runtime-root'
+[gazebo-1] [1;33m[Wrn] [LocalCache.cc:104] [0m[1;33mServer directory does not exist [[0m[1;33m/root/.gz/fuel/fuel.gazebosim.org[0m[1;33m][0m
+[async_slam_toolbox_node-6] [INFO] [1796612451.230677643] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-6] [INFO] [1796612451.240286511] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[async_slam_toolbox_node-6] [INFO] [1796612451.241352983] [slam_toolbox]: CeresSolver: Using SCHUR_JACOBI preconditioner.
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-6] [INFO] [1796612451.276206889] [slam_toolbox]: Activating
+[parameter_bridge-4] [INFO] [1796612451.955271387] [ros_gz_bridge]: Creating GZ->ROS Bridge: [clock (gz.msgs.Clock) -> clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796612451.958222707] [ros_gz_bridge]: Creating GZ->ROS Bridge: [joint_states (gz.msgs.Model) -> joint_states (sensor_msgs/msg/JointState)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796612451.961632131] [ros_gz_bridge]: Creating GZ->ROS Bridge: [odom (gz.msgs.Odometry) -> odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796612451.964625622] [ros_gz_bridge]: Creating GZ->ROS Bridge: [tf (gz.msgs.Pose_V) -> tf (tf2_msgs/msg/TFMessage)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796612451.968073526] [ros_gz_bridge]: Creating ROS->GZ Bridge: [cmd_vel (geometry_msgs/msg/TwistStamped) -> cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796612451.971446215] [ros_gz_bridge]: Creating GZ->ROS Bridge: [imu (gz.msgs.IMU) -> imu (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1796612451.972832733] [ros_gz_bridge]: Creating GZ->ROS Bridge: [scan (gz.msgs.LaserScan) -> scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[create-3] [INFO] [1796612455.922554021] [ros_gz_sim]: Requesting list of world names.
+[create-3] [INFO] [1796612460.922918127] [ros_gz_sim]: Requesting list of world names.
+[create-3] [INFO] [1796612465.923292262] [ros_gz_sim]: Requesting list of world names.
+[create-3] [INFO] [1796612470.923812643] [ros_gz_sim]: Requesting list of world names.
+[create-3] [INFO] [1796612475.924256105] [ros_gz_sim]: Requesting list of world names.
+[create-3] [INFO] [1796612476.806642079] [ros_gz_sim]: Entity creation successful.
+[gazebo-1] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:/opt/ros/jazzy/share/turtlebot3_gazebo/models/turtlebot3_burger/model.sdf:L141]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[INFO] [create-3]: process has finished cleanly [pid 78]
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="turtlebot3_burger"]/link[@name="base_scan"]/sensor[@name="hls_lfcd_lds"]/gz_frame_id:<data-string>:L163]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33m[GUI] [Wrn] [Application.cc:908] [0m[1;33m[QT] file::/WorldStats/WorldStats.qml:53:3: QML RowLayout: Binding loop detected for property "x"[0m[1;33m[0m
+[parameter_bridge-4] [INFO] [1796612478.110918238] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/TwistStamped to Gazebo gz.msgs.Twist (showing msg only once per type)
+[async_slam_toolbox_node-6] Info: clipped range threshold to be within minimum and maximum range!
+[async_slam_toolbox_node-6] [WARN] [1796612478.332918657] [slam_toolbox]: maximum laser range setting (8.0 m) exceeds the capabilities of the used Lidar (3.5 m)
+[async_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[gazebo-2] [1;33m[GUI] [Wrn] [Ogre2RenderTarget.cc:696] [0m[1;33mAnti-aliasing level of '[0m[1;33m8[0m[1;33m' [0m[1;33mis not supported; valid FSAA levels are: [0m[1;33m[ 0 ][0m[1;33m. Setting to 1[0m[1;33m[0m
+[async_slam_toolbox_node-6] WARNING: Logging before InitGoogleLogging() is written to STDERR
+[async_slam_toolbox_node-6] W20261207 03:02:26.245064    82 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 16.  Bounding to maximum number available.
+[async_slam_toolbox_node-6] W20261207 03:02:28.975924    82 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 16.  Bounding to maximum number available.
+[async_slam_toolbox_node-6] W20261207 03:03:00.379992    82 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 16.  Bounding to maximum number available.
+[async_slam_toolbox_node-6] W20261207 03:03:31.448225    82 preprocessor.cc:67] Specified options.num_threads: 50 exceeds maximum available from the threading model Ceres was compiled with: 16.  Bounding to maximum number available.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [wander-7]: sending signal 'SIGINT' to process[wander-7]
+[INFO] [async_slam_toolbox_node-6]: sending signal 'SIGINT' to process[async_slam_toolbox_node-6]
+[INFO] [robot_state_publisher-5]: sending signal 'SIGINT' to process[robot_state_publisher-5]
+[INFO] [parameter_bridge-4]: sending signal 'SIGINT' to process[parameter_bridge-4]
+[INFO] [gazebo-2]: sending signal 'SIGINT' to process[gazebo-2]
+[INFO] [gazebo-1]: sending signal 'SIGINT' to process[gazebo-1]
+[async_slam_toolbox_node-6] [INFO] [1796612697.423470560] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-5] [INFO] [1796612697.425642524] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-6] Unregistering sensor: Custom Described Lidar
+[wander-7] Traceback (most recent call last):
+[wander-7]   File "/ws/install/slam_bot/lib/slam_bot/wander", line 33, in <module>
+[wander-7]     sys.exit(load_entry_point('slam-bot', 'console_scripts', 'wander')())
+[wander-7]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[wander-7]   File "/ws/build/slam_bot/slam_bot/wander.py", line 84, in main
+[wander-7]     node.stop()
+[wander-7]   File "/ws/build/slam_bot/slam_bot/wander.py", line 73, in stop
+[wander-7]     self.publish(Twist())
+[wander-7]   File "/ws/build/slam_bot/slam_bot/wander.py", line 68, in publish
+[wander-7]     self.pub.publish(msg)
+[wander-7]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+[wander-7]     self.__publisher.publish(msg)
+[wander-7] rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423
+[parameter_bridge-4] [INFO] [1796612697.431354400] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [robot_state_publisher-5]: process has finished cleanly [pid 81]
+[INFO] [parameter_bridge-4]: process has finished cleanly [pid 80]
+[INFO] [async_slam_toolbox_node-6]: process has finished cleanly [pid 82]
+[ERROR] [wander-7]: process has died [pid 83, exit code 1, cmd '/ws/install/slam_bot/lib/slam_bot/wander --ros-args --params-file /tmp/launch_params_82v3b_bm'].
+[ERROR] [gazebo-1]: process has died [pid 75, exit code -9, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -r -s -v2 /opt/ros/jazzy/share/turtlebot3_gazebo/worlds/turtlebot3_world.world --force-version 8'].
+[ERROR] [gazebo-2]: process has died [pid 76, exit code -9, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -g -v2  --force-version 8'].

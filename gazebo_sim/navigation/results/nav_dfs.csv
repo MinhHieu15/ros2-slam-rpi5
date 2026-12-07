@@ -1,0 +1,5 @@
+algorithm,goal,reached,time_s,driven_m,final_error_m,min_scan_m,plan_ms,expanded,length_m,turns
+dfs,0,0,120.1,24.068,2.371,0.12,7.741,1431,76.319,844
+dfs,1,0,0.0,0.0,1.522,inf,0.029,1,nan,-1
+dfs,2,0,0.0,0.0,1.594,inf,0.014,1,nan,-1
+dfs,3,0,0.0,0.0,2.816,inf,0.015,1,nan,-1

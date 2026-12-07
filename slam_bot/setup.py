@@ -23,6 +23,8 @@ setup(
     entry_points={
         'console_scripts': [
             'wander = slam_bot.wander:main',
+            'nav = slam_bot.nav_node:main',
+            'bench = slam_bot.bench:main',
         ],
     },
 )

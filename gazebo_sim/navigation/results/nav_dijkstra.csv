@@ -1,0 +1,5 @@
+algorithm,goal,reached,time_s,driven_m,final_error_m,min_scan_m,plan_ms,expanded,length_m,turns
+dijkstra,0,1,21.2,3.054,0.106,0.121,44.933,4955,3.228,8
+dijkstra,1,1,16.5,2.187,0.109,0.205,21.364,2529,2.385,7
+dijkstra,2,1,20.2,2.915,0.115,0.215,27.569,3881,3.106,7
+dijkstra,3,1,28.6,3.946,0.113,0.208,44.331,4951,4.161,11
